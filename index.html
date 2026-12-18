@@ -6,159 +6,174 @@
 <title>Picora Media LLC · Digital media production, licensing and distribution</title>
 <meta name="description" content="Picora Media LLC is a Delaware digital media company that produces, licenses and distributes video and photo content for online platforms.">
 <!-- META DOMAIN VERIFICATION: paste the facebook-domain-verification meta tag here -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="scrollcraft.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="index.html"><span class="logo__mark">P</span>Picora Media LLC</a>
-    <nav class="nav" aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#company">Company</a>
-      <a class="btn" href="#contact">Contact us</a>
-    </nav>
-  </div>
+
+<!-- Folio: the margin chrome. Wordmark, current chapter, registration mark, contact. -->
+<header class="folio" aria-label="Site">
+  <a class="folio__mark" href="index.html" aria-label="Picora Media LLC, home">
+    <svg class="regmark" viewBox="0 0 40 40" aria-hidden="true">
+      <g class="regmark__a"><circle cx="20" cy="20" r="11"/><path d="M20 3v34M3 20h34"/></g>
+      <g class="regmark__b"><circle cx="20" cy="20" r="11"/><path d="M20 3v34M3 20h34"/></g>
+      <g class="regmark__k"><circle cx="20" cy="20" r="11"/><path d="M20 3v34M3 20h34"/></g>
+    </svg>
+    <span>Picora Media LLC</span>
+  </a>
+  <span class="folio__ch" aria-live="polite"><span class="folio__no">Title</span></span>
+  <a class="folio__contact" href="#colophon">Contact</a>
 </header>
 
 <main>
-<section class="hero" data-sc-act="flow" aria-labelledby="hero-title">
-  <div class="wrap" data-sc-in data-sc-stagger="70">
-    <div class="eyebrow">Digital media company · New York</div>
-    <h1 id="hero-title">Video and photo content, produced, licensed and distributed.</h1>
-    <p class="sub">Picora Media LLC creates short-form content and brings it to audiences on online and subscription platforms, from the first plan to the final release.</p>
-    <div class="actions">
-      <a class="btn" href="#contact">Contact us</a>
-      <a class="btn btn--ghost" href="#services">Our services</a>
+<!-- TITLE PAGE · paper · clarity -->
+<section class="ch ch--paper title" data-ch="Title" data-sc-act="flow" aria-labelledby="t-title">
+  <div class="wrap title__grid">
+    <div data-sc-in data-sc-stagger="80">
+      <p class="kicker">Digital media company · Delaware LLC · New York</p>
+      <h1 id="t-title" class="reg reg--hero reg--intro">Picora<br>Media LLC</h1>
+      <p class="title__sub">We produce video and photo content, license it, and distribute it to audiences on online and subscription platforms.</p>
     </div>
+    <nav class="toc" aria-label="Contents" data-sc-in data-sc-stagger="60">
+      <p class="toc__head">Contents</p>
+      <a href="#about"><span>I</span>About</a>
+      <a href="#services"><span>II</span>Services</a>
+      <a href="#work"><span>III</span>How we work</a>
+      <a href="#company"><span>IV</span>Company</a>
+      <a href="#colophon"><span>V</span>Contact</a>
+    </nav>
   </div>
-  <div class="hero__frame">
-    <div class="hero__img">
-      <img data-sc-parallax="-0.25" src="img/office.jpg" width="2000" height="1125" alt="The Picora Media editing room: desks with wide monitors showing video timelines in a bright office.">
+</section>
+
+<!-- I · ABOUT · cobalt · confidence -->
+<section id="about" class="ch ch--cobalt about" data-ch="I · About" data-sc-act="flow" aria-labelledby="about-title">
+  <div class="wrap">
+    <p class="chno" data-sc-in>Chapter I</p>
+    <h2 id="about-title" class="reg reg--inter">About</h2>
+    <div class="spread">
+      <div class="spread__text" data-sc-in data-sc-stagger="70">
+        <p class="big">A digital media company registered in the State of Delaware, with its business address in Montebello, New York.</p>
+        <p>We plan, produce and edit short-form video and photo content, manage the rights to it, and publish and promote it on digital platforms.</p>
+        <p>We work with creators, brands and platform partners, and we run our own online marketing to reach audiences directly.</p>
+      </div>
+      <figure class="spread__media">
+        <div class="media media--wide" data-sc-reveal="up" data-sc-reveal-at="0.05 0.45">
+          <img data-sc-parallax="-0.18" src="img/office.jpg" width="2000" height="1125" loading="lazy" alt="The Picora Media office: editors at wide monitors showing video timelines.">
+        </div>
+        <figcaption>The editing floor.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<div class="strip" aria-label="Company at a glance">
-  <div class="wrap">
-    <div><div class="k">Legal name</div><div class="v">Picora Media LLC</div></div>
-    <div><div class="k">Registered in</div><div class="v">Delaware, USA</div></div>
-    <div><div class="k">File number</div><div class="v">10772587</div></div>
-    <div><div class="k">Based in</div><div class="v">Montebello, NY</div></div>
-  </div>
-</div>
-
-<section id="about" class="sec" data-sc-act="flow" aria-labelledby="about-title">
-  <div class="wrap split">
-    <div class="photo" data-sc-reveal="left" data-sc-reveal-at="0.05 0.4">
-      <img src="img/meeting.jpg" width="1400" height="1050" loading="lazy" alt="The Picora Media team reviewing a content plan around a conference table.">
-    </div>
-    <div class="prose" data-sc-in data-sc-stagger="70">
-      <h2 id="about-title">About Picora Media</h2>
-      <p class="lead">A digital media company registered in the State of Delaware, with its business address in Montebello, New York.</p>
-      <p style="margin-top:20px">We plan, produce and edit short-form video and photo content, manage the rights to it, and publish and promote it on digital platforms. We work with creators, brands and platform partners, and we run our own online marketing to reach audiences directly.</p>
-      <ul class="ticks">
-        <li>Full cycle in one company: production to distribution</li>
-        <li>Rights-cleared content and clear licensing terms</li>
-        <li>Built for social and subscription platforms</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="services" class="sec sec--tint" data-sc-act="flow" aria-labelledby="services-title">
-  <div class="wrap">
-    <div class="head" data-sc-in>
-      <h2 id="services-title">Services</h2>
-      <p class="lead">What we do for creators, brands and platforms.</p>
-    </div>
-    <div class="cols" data-sc-in data-sc-stagger="70">
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div>
+<!-- II · SERVICES · coral · breadth (pan) -->
+<section id="services" class="ch ch--coral services" data-ch="II · Services" data-sc-act="pan" data-sc-span="2.6" aria-labelledby="services-title">
+  <div data-sc-stage class="services__stage">
+    <div class="rail" data-sc-pan="0.12">
+      <div class="rail__lead">
+        <p class="chno">Chapter II</p>
+        <h2 id="services-title" class="reg reg--inter">Services</h2>
+        <p class="rail__intro">Four things we do for creators, brands and platforms.</p>
+      </div>
+      <article class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg>
         <h3>Video production</h3>
-        <p>Short-form video for social and subscription platforms, from planning to final edit.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <p>Short-form video for social and subscription platforms, from the first plan to the final edit.</p>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg>
         <h3>Content licensing</h3>
-        <p>Rights management and licensing of photo and video content we produce or represent.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg></div>
+        <p>Rights management and licensing of the photo and video content we produce or represent.</p>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>
         <h3>Digital distribution</h3>
         <p>Publishing and managing content on online and subscription-based platforms.</p>
-      </div>
-      <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
         <h3>Online marketing</h3>
-        <p>Paid and organic campaigns that bring audiences to our content and partners.</p>
+        <p>Paid and organic campaigns that bring audiences to our content and our partners.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- III · HOW WE WORK · ink · the peak (scrub) -->
+<section id="work" class="ch ch--ink work" data-ch="III · How we work" data-sc-act="scrub" data-sc-span="3" data-sc-dwell="0.12" aria-labelledby="work-title">
+  <div data-sc-stage class="work__stage">
+    <div class="wrap work__grid">
+      <div class="work__copy">
+        <p class="chno" data-sc-cue="0 1 0 0">Chapter III</p>
+        <h2 id="work-title" class="reg reg--inter" data-sc-cue="0 1 0 0">How we work</h2>
+        <ol class="steps">
+          <li data-sc-cue="0.1 0.99 0.08 0.01"><strong>Plan</strong><span>Brief, audience and format for each platform.</span></li>
+          <li data-sc-cue="0.28 0.99 0.08 0.01"><strong>Produce</strong><span>Shoot or source the content, then edit and finish it.</span></li>
+          <li data-sc-cue="0.46 0.99 0.08 0.01"><strong>License</strong><span>Clear the rights and set licensing terms with partners.</span></li>
+          <li data-sc-cue="0.64 0.99 0.08 0.01"><strong>Distribute</strong><span>Publish, promote and report on results.</span></li>
+        </ol>
       </div>
+      <figure class="work__media">
+        <div class="work__frame">
+          <img class="sc-stage__poster" src="img/work-poster.jpg" alt="">
+          <video data-sc-scrub data-sc-src="img/work.mp4" data-sc-src-mobile="img/work-m.mp4" muted playsinline aria-hidden="true"></video>
+        </div>
+        <figcaption>An edit in progress at Picora Media.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<section class="sec" data-sc-act="flow" aria-labelledby="process-title">
-  <div class="wrap split split--rev">
-    <div class="photo" data-sc-reveal="right" data-sc-reveal-at="0.05 0.4">
-      <img src="img/editing.jpg" width="1400" height="1050" loading="lazy" alt="An editor working on a video timeline in the Picora Media office.">
-    </div>
-    <div data-sc-in data-sc-stagger="70">
-      <h2 id="process-title">How we work</h2>
-      <p class="lead">One team carries each project through four steps.</p>
-      <ol class="steps">
-        <li><div><strong>Plan</strong><span>Brief, audience and format for each platform.</span></div></li>
-        <li><div><strong>Produce</strong><span>Shoot or source the content, then edit and finish it.</span></div></li>
-        <li><div><strong>License</strong><span>Clear the rights and set licensing terms with partners.</span></div></li>
-        <li><div><strong>Distribute</strong><span>Publish, promote and report on results.</span></div></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section id="company" class="sec sec--tint" data-sc-act="flow" aria-labelledby="company-title">
-  <div class="wrap split" style="align-items:start">
-    <div data-sc-in>
-      <h2 id="company-title">Company information</h2>
-      <p class="lead">Official registration details of Picora Media LLC.</p>
-    </div>
-    <table class="facts" data-sc-in>
-      <tr><th>Legal name</th><td>Picora Media LLC</td></tr>
-      <tr><th>Entity type</th><td>Limited liability company</td></tr>
-      <tr><th>State of formation</th><td>Delaware, United States</td></tr>
-      <tr><th>Delaware file number</th><td>10772587</td></tr>
-      <tr><th>Formed</th><td>September 2026</td></tr>
-      <tr><th>Business address</th><td>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901<br>United States</td></tr>
-      <tr><th>Email</th><td><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></td></tr>
-    </table>
-  </div>
-</section>
-
-<section id="contact" class="band" data-sc-act="flow" aria-labelledby="contact-title">
+<!-- IV · COMPANY · paper · trust -->
+<section id="company" class="ch ch--paper company" data-ch="IV · Company" data-sc-act="flow" aria-labelledby="company-title">
   <div class="wrap">
-    <div data-sc-in>
-      <h2 id="contact-title">Work with Picora Media</h2>
-      <p>For business, licensing or partnership enquiries, email us and we will reply within two business days.</p>
-      <a class="btn btn--light" href="mailto:contact@picoramediallc.com">Email us</a>
+    <p class="chno" data-sc-in>Chapter IV</p>
+    <h2 id="company-title" class="reg reg--inter">Company</h2>
+    <div class="spread spread--company">
+      <div class="facts-wrap" data-sc-reveal="left" data-sc-reveal-at="0.08 0.42">
+        <table class="facts">
+          <caption>Official registration details of Picora Media LLC</caption>
+          <tr><th scope="row">Legal name</th><td>Picora Media LLC</td></tr>
+          <tr><th scope="row">Entity type</th><td>Limited liability company</td></tr>
+          <tr><th scope="row">State of formation</th><td>Delaware, United States</td></tr>
+          <tr><th scope="row">Delaware file number</th><td>10772587</td></tr>
+          <tr><th scope="row">Formed</th><td>September 2026</td></tr>
+          <tr><th scope="row">Business address</th><td>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901, United States</td></tr>
+          <tr><th scope="row">Email</th><td><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></td></tr>
+        </table>
+      </div>
+      <figure class="spread__media company__media" data-sc-in>
+        <div class="media media--tall">
+          <img data-sc-parallax="-0.15" src="img/meeting.jpg" width="1400" height="1050" loading="lazy" alt="The Picora Media team reviewing a content plan around a conference table.">
+        </div>
+        <figcaption>Planning with a partner.</figcaption>
+      </figure>
     </div>
-    <div class="box" data-sc-in>
-      <p><small>Email</small><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></p>
-      <p><small>Address</small>Picora Media LLC<br>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901, United States</p>
+  </div>
+</section>
+
+<!-- COLOPHON · cobalt · resolve -->
+<section id="colophon" class="ch ch--cobalt colophon" data-ch="V · Contact" data-sc-act="flow" aria-labelledby="colophon-title">
+  <div class="wrap">
+    <h2 id="colophon-title" class="reg reg--hero colophon__title">Work with<br>Picora Media.</h2>
+    <p class="colophon__line" data-sc-in>For business, licensing or partnership enquiries, write to <a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a>. We reply within two business days.</p>
+    <div class="masthead" data-sc-in data-sc-stagger="60">
+      <div><p class="mh__k">Company</p><p>Picora Media LLC<br>Delaware limited liability company<br>File no. 10772587</p></div>
+      <div><p class="mh__k">Address</p><p>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901<br>United States</p></div>
+      <div><p class="mh__k">Email</p><p><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></p></div>
+      <div><p class="mh__k">Legal</p><p><a href="privacy.html">Privacy Policy</a><br><a href="terms.html">Terms of Service</a></p></div>
     </div>
+    <p class="colophon__fine">© 2026 Picora Media LLC. All rights reserved.</p>
   </div>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© 2026 Picora Media LLC. All rights reserved.</span>
-    <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="#contact">Contact</a></nav>
-  </div>
-</footer>
 <script src="scrollcraft.js"></script>
 <script>ScrollCraft.mount(document.body);</script>
+<script src="register.js"></script>
 </body>
 </html>
