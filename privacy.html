@@ -6,22 +6,20 @@
 <title>Privacy Policy · Picora Media LLC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="picora.css">
-<style>
-  .legal { max-width: 46rem; margin: 0 auto; padding: calc(var(--bar-h) + 4rem) var(--sc-gutter, 1.5rem) 5rem; }
-  .legal h1 { font-weight: 800; font-stretch: 125%; font-size: clamp(2.2rem, 1.4rem + 2.8vw, 3.6rem); letter-spacing: -0.035em; line-height: 0.98; margin: 0; }
-  .legal .updated { font-family: var(--sc-font-mono); font-size: 0.8rem; color: var(--sc-ink-soft); margin: 1rem 0 2.5rem; }
-  .legal h2 { font-size: 1.3rem; letter-spacing: -0.015em; margin: 2.5rem 0 0.6rem; }
-  .legal p, .legal li { line-height: 1.65; color: #2A2C31; }
-  .legal a { color: var(--sc-accent); }
-  .foot--doc { position: static; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="bar">
-  <a class="bar__mark" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="7" width="22" height="18" rx="1.5"/></svg><span>Picora Media</span></a>
-  <a class="bar__cta" href="index.html#inquiry">Get in touch</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="logo__mark">P</span>Picora Media LLC</a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#company">Company</a>
+      <a class="btn" href="index.html#contact">Contact us</a>
+    </nav>
+  </div>
 </header>
 <main class="legal"><h1>Privacy Policy</h1>
 <p class="updated">Last updated: December 18, 2026</p>
@@ -47,9 +45,11 @@
 <p>We may update this policy from time to time. The date at the top shows when it was last changed.</p>
 <h2>Contact</h2>
 <p>Picora Media LLC, 400 Rella Blvd, Suite 207-298, Montebello, NY 10901, United States. Email: <a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a>.</p></main>
-<footer class="foot foot--doc">
-  <span>© 2026 Picora Media LLC · 400 Rella Blvd, Suite 207-298, Montebello, NY 10901</span>
-  <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Picora Media LLC · 400 Rella Blvd, Suite 207-298, Montebello, NY 10901</span>
+    <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="index.html#contact">Contact</a></nav>
+  </div>
 </footer>
 </body>
 </html>
