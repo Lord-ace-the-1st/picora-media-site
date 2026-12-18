@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="scrollcraft.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,40 +26,64 @@
 </header>
 
 <main>
-<div class="hero">
-  <div class="wrap">
-    <h1>Digital media production, licensing and distribution.</h1>
-    <p>Picora Media LLC produces video and photo content and distributes it to audiences on online and subscription platforms.</p>
-    <a class="btn" href="#contact">Contact us</a>
-    <div class="meta">Picora Media LLC · Delaware limited liability company · Montebello, New York</div>
-  </div>
-</div>
-
-<section id="about">
-  <div class="wrap split">
-    <div>
-      <h2>About us</h2>
-      <p class="lead" style="margin-bottom:0">Picora Media LLC is a digital media company registered in the State of Delaware, with its business address in Montebello, New York.</p>
+<section class="hero" data-sc-act="flow" aria-labelledby="hero-title">
+  <div class="wrap" data-sc-in data-sc-stagger="70">
+    <div class="eyebrow">Digital media company · New York</div>
+    <h1 id="hero-title">Video and photo content, produced, licensed and distributed.</h1>
+    <p class="sub">Picora Media LLC creates short-form content and brings it to audiences on online and subscription platforms, from the first plan to the final release.</p>
+    <div class="actions">
+      <a class="btn" href="#contact">Contact us</a>
+      <a class="btn btn--ghost" href="#services">Our services</a>
     </div>
-    <div>
-      <p>We create short-form video and photo content, manage the licensing of that content, and publish and promote it on digital platforms. Our work covers the full cycle: planning, production, editing, rights management and distribution.</p>
-      <p>We work with creators, brands and platform partners, and we run our own online marketing to reach audiences directly.</p>
+  </div>
+  <div class="hero__frame">
+    <div class="hero__img">
+      <img data-sc-parallax="-0.25" src="img/office.jpg" width="2000" height="1125" alt="The Picora Media editing room: desks with wide monitors showing video timelines in a bright office.">
     </div>
   </div>
 </section>
 
-<section id="services">
+<div class="strip" aria-label="Company at a glance">
   <div class="wrap">
-    <h2>Services</h2>
-    <p class="lead">What we do for creators, brands and platforms.</p>
-    <div class="cols">
+    <div><div class="k">Legal name</div><div class="v">Picora Media LLC</div></div>
+    <div><div class="k">Registered in</div><div class="v">Delaware, USA</div></div>
+    <div><div class="k">File number</div><div class="v">10772587</div></div>
+    <div><div class="k">Based in</div><div class="v">Montebello, NY</div></div>
+  </div>
+</div>
+
+<section id="about" class="sec" data-sc-act="flow" aria-labelledby="about-title">
+  <div class="wrap split">
+    <div class="photo" data-sc-reveal="left" data-sc-reveal-at="0.05 0.4">
+      <img src="img/meeting.jpg" width="1400" height="1050" loading="lazy" alt="The Picora Media team reviewing a content plan around a conference table.">
+    </div>
+    <div class="prose" data-sc-in data-sc-stagger="70">
+      <h2 id="about-title">About Picora Media</h2>
+      <p class="lead">A digital media company registered in the State of Delaware, with its business address in Montebello, New York.</p>
+      <p style="margin-top:20px">We plan, produce and edit short-form video and photo content, manage the rights to it, and publish and promote it on digital platforms. We work with creators, brands and platform partners, and we run our own online marketing to reach audiences directly.</p>
+      <ul class="ticks">
+        <li>Full cycle in one company: production to distribution</li>
+        <li>Rights-cleared content and clear licensing terms</li>
+        <li>Built for social and subscription platforms</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="sec sec--tint" data-sc-act="flow" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="head" data-sc-in>
+      <h2 id="services-title">Services</h2>
+      <p class="lead">What we do for creators, brands and platforms.</p>
+    </div>
+    <div class="cols" data-sc-in data-sc-stagger="70">
       <div class="card">
         <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div>
         <h3>Video production</h3>
         <p>Short-form video for social and subscription platforms, from planning to final edit.</p>
       </div>
       <div class="card">
-        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div>
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <h3>Content licensing</h3>
         <p>Rights management and licensing of photo and video content we produce or represent.</p>
       </div>
@@ -76,13 +101,31 @@
   </div>
 </section>
 
-<section id="company">
-  <div class="wrap split">
-    <div>
-      <h2>Company information</h2>
-      <p class="lead" style="margin-bottom:0">Official registration details of Picora Media LLC.</p>
+<section class="sec" data-sc-act="flow" aria-labelledby="process-title">
+  <div class="wrap split split--rev">
+    <div class="photo" data-sc-reveal="right" data-sc-reveal-at="0.05 0.4">
+      <img src="img/editing.jpg" width="1400" height="1050" loading="lazy" alt="An editor working on a video timeline in the Picora Media office.">
     </div>
-    <table class="facts">
+    <div data-sc-in data-sc-stagger="70">
+      <h2 id="process-title">How we work</h2>
+      <p class="lead">One team carries each project through four steps.</p>
+      <ol class="steps">
+        <li><div><strong>Plan</strong><span>Brief, audience and format for each platform.</span></div></li>
+        <li><div><strong>Produce</strong><span>Shoot or source the content, then edit and finish it.</span></div></li>
+        <li><div><strong>License</strong><span>Clear the rights and set licensing terms with partners.</span></div></li>
+        <li><div><strong>Distribute</strong><span>Publish, promote and report on results.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="company" class="sec sec--tint" data-sc-act="flow" aria-labelledby="company-title">
+  <div class="wrap split" style="align-items:start">
+    <div data-sc-in>
+      <h2 id="company-title">Company information</h2>
+      <p class="lead">Official registration details of Picora Media LLC.</p>
+    </div>
+    <table class="facts" data-sc-in>
       <tr><th>Legal name</th><td>Picora Media LLC</td></tr>
       <tr><th>Entity type</th><td>Limited liability company</td></tr>
       <tr><th>State of formation</th><td>Delaware, United States</td></tr>
@@ -94,15 +137,16 @@
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="wrap split">
-    <div>
-      <h2>Contact us</h2>
-      <p class="lead" style="margin-bottom:0">For business, licensing or partnership enquiries, email us and we will reply within two business days.</p>
+<section id="contact" class="band" data-sc-act="flow" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div data-sc-in>
+      <h2 id="contact-title">Work with Picora Media</h2>
+      <p>For business, licensing or partnership enquiries, email us and we will reply within two business days.</p>
+      <a class="btn btn--light" href="mailto:contact@picoramediallc.com">Email us</a>
     </div>
-    <div class="contact-box">
-      <p><strong>Email</strong><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></p>
-      <p style="margin:0"><strong>Address</strong>Picora Media LLC<br>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901, United States</p>
+    <div class="box" data-sc-in>
+      <p><small>Email</small><a href="mailto:contact@picoramediallc.com">contact@picoramediallc.com</a></p>
+      <p><small>Address</small>Picora Media LLC<br>400 Rella Blvd, Suite 207-298<br>Montebello, NY 10901, United States</p>
     </div>
   </div>
 </section>
@@ -114,5 +158,7 @@
     <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="#contact">Contact</a></nav>
   </div>
 </footer>
+<script src="scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
 </body>
 </html>
